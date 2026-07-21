@@ -77,7 +77,6 @@ public class StudentGradeManager {
         System.out.print("Choose an option: ");
     }
 
-    // 1. دالة عرض أسماء الطلاب فقط
     public static void showAllStudentsNames(String[] names) {
         System.out.println("\n--- Registered Students ---");
         for (int i = 0; i < names.length; i++) {
@@ -105,7 +104,7 @@ public class StudentGradeManager {
         for (int i = 0; i < names.length; i++) {
             if (names[i].equalsIgnoreCase(searchName)) {
                 found = true;
-                System.out.println("\n✅ Student Found!");
+                System.out.println("\n Student Found!");
                 System.out.println("Name: " + names[i]);
                 for (int j = 0; j < 3; j++) {
                     double g = grades[i][j];
